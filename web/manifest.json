@@ -1,0 +1,11 @@
+{
+  "name": "La Cucina",
+  "short_name": "La Cucina",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FDF6EC",
+  "theme_color": "#7A2212",
+  "description": "La Cucina — кулінарний сайт",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
